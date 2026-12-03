@@ -8,6 +8,7 @@ import {
   routeFakeBoatDownloads,
 } from "../../providers/computer/boat/boat-sandbox.test-support.js";
 import { fakeBoxdProvider } from "../../providers/computer/boxd/boxd-sandbox.test-support.js";
+import { emulatedComputeSdk } from "../../providers/computer/computesdk/computesdk-sandbox.test-support.js";
 import { emulatedCreateOS } from "../../providers/computer/createos/createos-sandbox.test-support.js";
 import { emulatedDaytona } from "../../providers/computer/daytona/daytona-sandbox.test-support.js";
 import { DesktopSandboxProvider } from "../../providers/computer/desktop/desktop-sandbox.js";
@@ -114,6 +115,11 @@ const fixtures: Record<KnownSandboxKind, SandboxConformanceFixture> = {
   railway: { provider: () => emulatedRailway().provider, workspace: false, unsetEnv: true },
   digitalocean: {
     provider: () => emulatedDigitalOcean().provider,
+    workspace: true,
+    unsetEnv: true,
+  },
+  computesdk: {
+    provider: () => emulatedComputeSdk("platform").provider(),
     workspace: true,
     unsetEnv: true,
   },

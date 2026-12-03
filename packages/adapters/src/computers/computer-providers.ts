@@ -1,5 +1,6 @@
 import { boatComputer } from "../providers/computer/boat/boat-computer.js";
 import { boxdComputer } from "../providers/computer/boxd/boxd-computer.js";
+import { computesdkComputer } from "../providers/computer/computesdk/computesdk-computer.js";
 import { createosComputer } from "../providers/computer/createos/createos-computer.js";
 import { daytonaComputer } from "../providers/computer/daytona/daytona-computer.js";
 import { desktopComputer } from "../providers/computer/desktop/desktop-computer.js";
@@ -35,6 +36,7 @@ export const computerProviders = {
   instabox: instaboxComputer,
   railway: railwayComputer,
   digitalocean: digitaloceanComputer,
+  computesdk: computesdkComputer,
   kubernetes: kubernetesComputer,
   incus: incusComputer,
   exe: exeComputer,
