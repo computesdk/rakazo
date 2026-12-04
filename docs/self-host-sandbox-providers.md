@@ -728,9 +728,8 @@ ComputeSDK computers are sandboxes created through platform.computesdk.com with 
 `COMPUTE_API_KEY`. The platform picks the underlying provider from the organization's routing
 settings. The first start installs the desktop tools and Chrome unless the image already has them;
 `COMPUTESDK_IMAGE`, `COMPUTESDK_TEMPLATE_ID` or `COMPUTESDK_SNAPSHOT_ID` start new computers from
-a prepared image instead. Stopping a computer pauses it when its sandbox supports pausing and
-destroys it otherwise, and the next start restores the saved workspace. A single command runs for
-at most 290 seconds.
+a prepared image instead. The platform cannot pause a sandbox, so stopping a computer destroys
+it. A single command runs for at most 290 seconds.
 
 ### DigitalOcean computers
 
