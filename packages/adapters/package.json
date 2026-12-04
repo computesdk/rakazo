@@ -98,6 +98,6 @@
     "vitest": "5.1.0"
   },
   "optionalDependencies": {
-    "computesdk": "4.1.25"
+    "computesdk": "4.1.29"
   }
 }
